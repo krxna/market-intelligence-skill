@@ -1,0 +1,128 @@
+{
+  "skill_name": "market-intelligence-skill",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We're a B2B SaaS company selling project management software to construction companies. Build me a battlecard for Procore — our main competitor. They seem to be winning a lot of our deals lately.",
+      "expected_output": "A complete sales battlecard covering Procore's strengths (honestly stated), weaknesses backed by customer review evidence, our differentiators, 3-4 common objections with winning responses, landmine questions, and proof points. Should be in a clean scannable format with a clear last-updated date.",
+      "assertions": [
+        {
+          "text": "Battlecard includes a section on competitor strengths (honest, not dismissive)",
+          "type": "content_check"
+        },
+        {
+          "text": "Weaknesses are backed by specific evidence (review quotes, data) not generic claims",
+          "type": "content_check"
+        },
+        {
+          "text": "At least 3 objection-response pairs are included",
+          "type": "content_check"
+        },
+        {
+          "text": "The output includes a last-updated date",
+          "type": "format_check"
+        },
+        {
+          "text": "The output is formatted for quick scanning (uses headers, bullets, or table)",
+          "type": "format_check"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "What's the TAM for AI-powered customer support software? We're trying to put together a Series B deck and need a defensible market size number with methodology. We sell to e-commerce companies primarily.",
+      "expected_output": "A complete TAM/SAM/SOM analysis using both top-down (analyst data) and bottom-up (number of e-commerce companies × average support software spend) methodologies, reconciled into a final number with clear assumptions. Should include a sensitivity table and note the e-commerce segment constraint for SAM. Sources cited with dates.",
+      "assertions": [
+        {
+          "text": "Both top-down and bottom-up methodologies are presented",
+          "type": "content_check"
+        },
+        {
+          "text": "TAM, SAM, and SOM are all calculated and distinguished",
+          "type": "content_check"
+        },
+        {
+          "text": "E-commerce constraint is applied to narrow from TAM to SAM",
+          "type": "content_check"
+        },
+        {
+          "text": "At least one source is cited with a date for market size data",
+          "type": "content_check"
+        },
+        {
+          "text": "Key assumptions are listed with what-if analysis",
+          "type": "content_check"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Can you mine customer reviews for HubSpot and tell me what their customers are actually frustrated about? We're Salesforce and trying to understand where HubSpot is vulnerable.",
+      "expected_output": "A structured customer intelligence report covering: top frustration themes from G2/Capterra reviews with specific evidence, NPS proxy score, switching triggers (what made customers leave), and competitive implications for Salesforce. Should distinguish between factual review data and analyst inferences.",
+      "assertions": [
+        {
+          "text": "At least 3 distinct frustration themes are identified with supporting evidence",
+          "type": "content_check"
+        },
+        {
+          "text": "Output clearly distinguishes facts (from reviews) from inferences",
+          "type": "content_check"
+        },
+        {
+          "text": "Review sources are named (G2, Capterra, etc.) rather than generic 'reviews'",
+          "type": "content_check"
+        },
+        {
+          "text": "Strategic implications for Salesforce are included (so what / now what)",
+          "type": "content_check"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Do a Porter's Five Forces analysis for the HR software market. We're considering entering this space.",
+      "expected_output": "A complete Porter's Five Forces analysis with each force rated (High/Medium/Low intensity), specific evidence for each rating, trend assessment (getting better or worse), and overall industry attractiveness conclusion with strategic implications for market entry.",
+      "assertions": [
+        {
+          "text": "All five forces are analyzed (rivalry, new entrants, substitutes, buyer power, supplier power)",
+          "type": "content_check"
+        },
+        {
+          "text": "Each force has a clear rating (High/Medium/Low) with evidence",
+          "type": "content_check"
+        },
+        {
+          "text": "Overall attractiveness conclusion is stated",
+          "type": "content_check"
+        },
+        {
+          "text": "Strategic recommendations for market entry are included",
+          "type": "content_check"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Build me a visual competitive positioning map for the no-code automation space — tools like Zapier, Make, n8n, Tray.io, and Workato. I want to understand where the white space is.",
+      "expected_output": "A competitive positioning map with two meaningful, non-correlated axes appropriate for this category, all 5 named companies plotted, white space clearly identified, and strategic commentary on what the positioning implies for a new entrant. Should be rendered as an HTML artifact or clearly described 2×2 quadrant.",
+      "assertions": [
+        {
+          "text": "Two meaningful axes are defined with pole labels",
+          "type": "content_check"
+        },
+        {
+          "text": "All 5 named companies (Zapier, Make, n8n, Tray.io, Workato) are positioned",
+          "type": "content_check"
+        },
+        {
+          "text": "White space or underserved positioning is identified",
+          "type": "content_check"
+        },
+        {
+          "text": "Strategic implication of the positioning is stated",
+          "type": "content_check"
+        }
+      ]
+    }
+  ]
+}
